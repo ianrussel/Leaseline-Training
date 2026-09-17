@@ -1,0 +1,13 @@
+{
+  "run_name": "seed0",
+  "seed": 0,
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter_dir": "../../runs/seed0/adapter",
+  "base_mean_field_accuracy": 0.5366666666666666,
+  "base_parse_rate": 1.0,
+  "tuned_mean_field_accuracy": 0.9266666666666666,
+  "tuned_parse_rate": 1.0,
+  "gain": 0.39,
+  "min_task_gain": 0.05,
+  "verdict": "ACCEPT"
+}

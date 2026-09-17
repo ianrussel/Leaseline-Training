@@ -1,6 +1,8 @@
-# Adapter weights/checkpoints - large (hundreds of MB to a few GB), reproducible by re-running
-# train.py. report.json/eval_*.json stay tracked - those are the actual evidence a run happened.
+# Adapter weights/checkpoints/merged models - large (tens of MB to a few GB), reproducible by
+# re-running train.py (adapter) or merge_adapter.py (merged). report.json/eval_*.json stay
+# tracked - those are the actual evidence a run happened.
 runs/*/adapter/
+runs/*/merged/
 runs/*/checkpoint-*/
 
 __pycache__/
@@ -8,3 +10,13 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+bin
+include
+lib
+lib64
+pyvenv.cfg
+share
+
+# Pod-specific connection details (IP/port/keys) for running train.py on rented GPUs - session-
+# specific, never meant to be committed. See remote-compute/runpod.md for the actual runbook.
+remote-compute/

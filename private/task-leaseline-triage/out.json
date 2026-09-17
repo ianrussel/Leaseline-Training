@@ -1,0 +1,343 @@
+[
+  {
+    "index": 0,
+    "input": "Hey there's a loud banging noise coming from the water heater need to check that out pronto lol \ud83d\udee0\ufe0f",
+    "target": {
+      "category": "Plumbing",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['pronto'])"
+    ]
+  },
+  {
+    "index": 2,
+    "input": "hey it's unit 14a, i saw a wasp nest forming on the balcony, pls come ASAP \ud83d\udc1c",
+    "target": {
+      "category": "Pest",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 6,
+    "input": "heyitsunit20dthere'saweerdbangnoiseinthewallsatnightasapplease",
+    "target": {
+      "category": "Noise",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 7,
+    "input": "hey man, i need to let u know that the smoke detector in my livin room on unit 28b it's goin off like crazy, prob needs a new bttty wdy u can tckk",
+    "target": {
+      "category": "General",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['smoke'])"
+    ]
+  },
+  {
+    "index": 11,
+    "input": "hey bro in my room the smoke detector's been going off constantly, think it might need a new battery buddy",
+    "target": {
+      "category": "General",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['smoke'])"
+    ]
+  },
+  {
+    "index": 15,
+    "input": "like, half the plugs in the kitchen aren't working properly right now \ud83d\ude40",
+    "target": {
+      "category": "Electrical",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['right now'])"
+    ]
+  },
+  {
+    "index": 16,
+    "input": "hey dude it's unit 1d the garbage dispo is totally jammed and making like a loud buzz i really need this fixed pronto thx",
+    "target": {
+      "category": "Appliance",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['pronto'])"
+    ]
+  },
+  {
+    "index": 21,
+    "input": "Hey its unit 7d smoke detector in the bedroom keep going off probs need new battery also like a ceiling tile fell in the hall thx",
+    "target": {
+      "category": "General",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['smoke'])"
+    ]
+  },
+  {
+    "index": 26,
+    "input": "hey hey its unit 17c ants getting pretty close to the bathroom window need to handle this ASAP ok?",
+    "target": {
+      "category": "Pest",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 28,
+    "input": "hey it's unit 24d we found a wasp nest like right now on the balcony need this sorted ASAP ok?",
+    "target": {
+      "category": "Pest",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap', 'right now'])"
+    ]
+  },
+  {
+    "index": 31,
+    "input": "its unit 25b upstairs neighbors have been super noisy all week man pls solve ASAP",
+    "target": {
+      "category": "Noise",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 34,
+    "input": "hey dude, in my unit its like there's a weird smell coming from the vents whenever the heater turns on and i cant get any hot water since this mornin'. lemme know hey?",
+    "target": {
+      "category": "HVAC",
+      "urgency": "High"
+    },
+    "issues": [
+      "labeled High but message reads low-urgency (matched: ['whenever'])"
+    ]
+  },
+  {
+    "index": 35,
+    "input": "hey dude it's unit 37a i found a wasp nest on the balcony need to get rid of it ASAP ok?",
+    "target": {
+      "category": "Pest",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 36,
+    "input": "its unit 2d ants spotted near the bedroom window need to check this out ASAP ok?",
+    "target": {
+      "category": "Pest",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 43,
+    "input": "hey dude there's a slow drain in my tub and water is backing up when I'm taking a shower man this needs to be looked at pronto sorry for any inconvenience",
+    "target": {
+      "category": "Plumbing",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['pronto'])"
+    ]
+  },
+  {
+    "index": 59,
+    "input": "hey there's like an annoying car alarm going off in the garage ur help pls ASAP",
+    "target": {
+      "category": "Noise",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 66,
+    "input": "hey ants coming in near the hall win lol pls come ASAP guys",
+    "target": {
+      "category": "Pest",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 75,
+    "input": "its unit 21d mailbox lock is busted, key don't want to turn, can u pls get here ASAP?",
+    "target": {
+      "category": "General",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 77,
+    "input": "hey there it\u2019s unit 21b there\u2019s like this weird banging sound in the walls at nite help pls ASAP",
+    "target": {
+      "category": "Noise",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 80,
+    "input": "hey parking gate been stuck open for 2 days now and the balcony railing kinda wobbles a bit when I try to lean on it so pls ASAP pls",
+    "target": {
+      "category": "General",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 82,
+    "input": "hey bro, unit 16b livin room win doensn't want to shut all the way, lettin' cold air come through, pls fix ASAP",
+    "target": {
+      "category": "Structural",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 100,
+    "input": "Hey its the water heater in unit 20D making that loud bang i noticed i need to check on that ASAP.",
+    "target": {
+      "category": "Plumbing",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 103,
+    "input": "hey hey there its unit 6a there's this weird banging noise at night dude pls get it checked ASAP ok kay?",
+    "target": {
+      "category": "Noise",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 119,
+    "input": "hey so the water heater in unit 2d is being loud with that banging sound and totally appreciate it if u could look into this pronto pls \ud83d\ude4f",
+    "target": {
+      "category": "Plumbing",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['pronto'])"
+    ]
+  },
+  {
+    "index": 122,
+    "input": "Hey it's unit 3b, we found a wasp nest on the balcony needs taken care of ASAP.",
+    "target": {
+      "category": "Pest",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 129,
+    "input": "Hey so the ceiling fan in the hall is grumbling and needin' some attention ASAP pls",
+    "target": {
+      "category": "Electrical",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 130,
+    "input": "hey so its unit 10a bro i noticed a crack on the bathroom wall need to get that looked at ASAP man",
+    "target": {
+      "category": "Structural",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 132,
+    "input": "heyitsunit39Dwashingmachineleaksalittleintothefloorduringthespincycleasapplease",
+    "target": {
+      "category": "Appliance",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 142,
+    "input": "Hey it\u2019s unit 20D mailbox lock messed up, key won\u2019t turn needs fixing ASAP ok?",
+    "target": {
+      "category": "General",
+      "urgency": "Low"
+    },
+    "issues": [
+      "labeled Low but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 145,
+    "input": "hey its unit 23d water heater be making that loud banging noise pls get to it ASAP",
+    "target": {
+      "category": "Plumbing",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  },
+  {
+    "index": 149,
+    "input": "its the window in the bath of unit 7b that doesn't fully close and letting cold air come in need to fix this ASAP",
+    "target": {
+      "category": "Structural",
+      "urgency": "Medium"
+    },
+    "issues": [
+      "labeled Medium but message reads urgent (matched: ['asap'])"
+    ]
+  }
+]

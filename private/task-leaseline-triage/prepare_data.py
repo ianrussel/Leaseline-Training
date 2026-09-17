@@ -133,7 +133,8 @@ def main():
     write_jsonl(os.path.join(args.out_dir, "train.jsonl"), train)
 
     print(f"[prepare] wrote gold={len(gold)}, train={len(train)} -> {args.out_dir}")
-    print("[prepare] next: review gold.jsonl by hand, then run train.py --config config.yaml")
+    print("[prepare] next: python review_gold.py to shortlist gold.jsonl rows worth a manual "
+          "look (see this folder's README, 'Reviewing gold.jsonl'), then run train.py")
 
 
 if __name__ == "__main__":

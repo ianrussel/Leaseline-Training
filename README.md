@@ -35,7 +35,9 @@ cd private/task-leaseline-triage
 
 # 1. Build the training data from the product repo's dataset (CPU, instant)
 python prepare_data.py
-#    review data/gold.jsonl by hand - this is real product data, not a throwaway benchmark
+#    review data/gold.jsonl by hand - this is real product data, not a throwaway benchmark.
+#    python review_gold.py shortlists rows worth a look (see that folder's README for details
+#    and what to do with anything it turns up).
 
 # 2. Fine-tune (needs a GPU - see that folder's README for sizing/RunPod notes)
 python train.py --config config.yaml --seed 0

@@ -1,0 +1,2803 @@
+{
+  "adapter": "../../runs/seed0/adapter",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n": 150,
+  "fields": [
+    "category",
+    "urgency"
+  ],
+  "mean_field_accuracy": 0.9266666666666666,
+  "parse_rate": 1.0,
+  "per_row": [
+    {
+      "input": "Hey there's a loud banging noise coming from the water heater need to check that out pronto lol \ud83d\udee0\ufe0f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "like there's a burny odor coming from the outlet by the water heater so lemme know if u smell anything weird \ud83e\udd14",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are scheduling immediate action.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are scheduling immediate action."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey it's unit 14a, i saw a wasp nest forming on the balcony, pls come ASAP \ud83d\udc1c",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so uhh unit 19c balcony rail kinda wobbles if you try to lean on it and like the vent in my living room its almost useless cuz hardly anything comes through it lol",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey so its unit 2d neighbors upstairs have been super loud every night this week thx",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so its unit 36a and the balnc railin feels a bit wobbly when i try to lean on it, gotta get this checked ASAP pls",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "heyitsunit20dthere'saweerdbangnoiseinthewallsatnightasapplease",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i need to let u know that the smoke detector in my livin room on unit 28b it's goin off like crazy, prob needs a new bttty wdy u can tckk",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 2c balcony railing kinda feels wobbly when I try to lean on it lemme know if ya need help fixing it or something.",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next day.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next day."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so my furnace's been making that loud clicking noise right before it turns on and idk if u guys heard it too lol. wanna know how to fix it?",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey someone\u2019s car alarm keep goin\u2019 off in the garage can u pls check if ur free lol",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey bro in my room the smoke detector's been going off constantly, think it might need a new battery buddy",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude, i.imgur/its the toilet in my room that won't stop flushing can u pls check on this for me? ur unit 34d \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so its unit 33b ants coming in near the bathroom window lemme know \ud83d\udc1c",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, ur unit 22d water heater be making that loud bang noise again, thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "like, half the plugs in the kitchen aren't working properly right now \ud83d\ude40",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude it's unit 1d the garbage dispo is totally jammed and making like a loud buzz i really need this fixed pronto thx",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 20c got a smell coming from the outlet by the cabinet can u pls check on that when u get a chance?",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of personnel.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of personnel."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, u know what i mean? my garage door on unit 15C ain't closing all the way, could you take a look at that for me bro? really need this fixed.",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i need to let u know that the intercom at the front buzzer for my place (unit 22a) isn't working properly. thx",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey man, I know there\u2019s been this annoying car alarm in the garage keep goin off. Can you look into it? Appreciate it man.",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its unit 7d smoke detector in the bedroom keep going off probs need new battery also like a ceiling tile fell in the hall thx",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your report on the structural concern as well.\", \"additional_issues\": [{\"category\": \"Structural\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your report on the structural concern as well.",
+        "additional_issues": [
+          {
+            "category": "Structural",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i just noticed that the water heater in my unit 21c is making like a big boomin' sound and could u please check on it lmk?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, ur bathroom vent in unit 15a barely moves anything, would appreciate it if u could look into that. got a bit stinky havin no airflow like that.",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey it\u2019s u29b, heard some weird scratching noises in the walls at night, thinking it might be a little critter.",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "Hey man, its the window in the kitchen of unit 3b not closing all the way. Cold air getting in when u got time to look at it?",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey hey its unit 17c ants getting pretty close to the bathroom window need to handle this ASAP ok?",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there's a water stain on the ceiling gettin' bigger need to check on this ASAP thx",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate action.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate action."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey it's unit 24d we found a wasp nest like right now on the balcony need this sorted ASAP ok?",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there, washing machine leaked a tiny bit on the floor during spin session. Appreciate it.",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, it\u2019s unit 9d, and there\u2019s this weird bangin\u2019 noise in the walls at night, thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 25b upstairs neighbors have been super noisy all week man pls solve ASAP",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude, u know my place 39a? tht guy parked his car in the garage is keepin that siren goin off all night. and like on the ceiling there's this water spot gettin bigger.",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "Hey so the bath vent barely moves and there's that weird banging noise in the wall at night, man this is getting annoying.",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude, in my unit its like there's a weird smell coming from the vents whenever the heater turns on and i cant get any hot water since this mornin'. lemme know hey?",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next 24 hours.\", \"additional_issues\": [{\"category\": \"Plumbing\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next 24 hours.",
+        "additional_issues": [
+          {
+            "category": "Plumbing",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude it's unit 37a i found a wasp nest on the balcony need to get rid of it ASAP ok?",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and shall arrange for one of our team members to inspect the matter within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and shall arrange for one of our team members to inspect the matter within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 2d ants spotted near the bedroom window need to check this out ASAP ok?",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey toiiittt is clogged nd wont flussh allll also the bldg's fir eaalm chrripped randomlly 4 hrs last night lemme nw 2 k. \ud83d\ude24",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to dispatch personnel promptly within the next day or two.\", \"additional_issues\": [{\"category\": \"General\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to dispatch personnel promptly within the next day or two.",
+        "additional_issues": [
+          {
+            "category": "General",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 29a got a slow drain in the tub, water backs up when I shower. any chance u can look at it?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its unit 13a, someone\u2019s car alarm in the garage keeps going off. Let me know?",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the thing at the main entrance to my place down there by unit 17b ain't locking right anymore lmao",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of personnel.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of personnel."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, its the toilet in the hall of unit 2d still not working right, like forever. lemme know if u can take a look soon, thanks.",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so its unit 31c bro a pipe just burst under the sink and water all over now if u can grab some towels or something to mop up or at least turn off the main water thingie lol \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of a service representative.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of a service representative."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude there's a slow drain in my tub and water is backing up when I'm taking a shower man this needs to be looked at pronto sorry for any inconvenience",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 2b the tub has a slow drain and sometimes water backs up when I shower, and my washer leaks a bit on the floor during spin. thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule. Additionally, I have noted down your concern regarding the appliance issue for concurrent review.\", \"additional_issues\": [{\"category\": \"Appliance\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule. Additionally, I have noted down your concern regarding the appliance issue for concurrent review.",
+        "additional_issues": [
+          {
+            "category": "Appliance",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey it's unit 40d man, those ants are getting pretty close to the bath window urgely need help with this thx",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey man, i noticed weird smell coming from the vents especially when they turn on for heating. gotta get that checked out. thx",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next 24 hours.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next 24 hours."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so there's like a really slow drain in the tub and water backs up whenever I take a shower also the AC hasnt been cooling for 4 days does u have a sec?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule an inspection by one of our team members within the upcoming week. Additionally, the HVAC concern is documented as well.\", \"additional_issues\": [{\"category\": \"HVAC\", \"urgency\": \"High\"}]}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule an inspection by one of our team members within the upcoming week. Additionally, the HVAC concern is documented as well.",
+        "additional_issues": [
+          {
+            "category": "HVAC",
+            "urgency": "High"
+          }
+        ]
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey man, i noticed a crack on the wall in my room at unit 1c, thought u should know.",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there's been an issue with the water heater bangin' pretty loud atm could you take a look at that pls? \ud83d\udee0\ufe0f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so its unit 37d my fridge ain't coolin' right and stuff is goin' bad \ud83e\udd26\u200d\u2642\ufe0f",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand the importance of timely service. We are allocating resources to address your concern promptly, aiming to have a technician on site within twenty-four hours.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand the importance of timely service. We are allocating resources to address your concern promptly, aiming to have a technician on site within twenty-four hours."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so half the outlets in the kitchen are not working now pls",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey so its unit 23d and half the outlets in the kitchen stopped working lemme know \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, it's unit 10d, mice got in the pantry and chewed up a cereal box, thanks \ud83d\ude29",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel on site within the next day.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel on site within the next day."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there no heat and its super frigid in here pls fix ASAP \ud83e\udd76\u2744\ufe0f",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are scheduling immediate action.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are scheduling immediate action."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so im pretty sure on unit 38b the mailbox lock is busted and the key wont turn if u can check on that later tysm",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there so the front door not locking right anymore lemme know okay?",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of personnel.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of personnel."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there garage door won't fully close ya \ud83d\ude48",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there its unit 16a in the bdrm was sparking when I plugged something in need ya help ASAP please",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate dispatch of a service representative.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate dispatch of a service representative."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there's like an annoying car alarm going off in the garage ur help pls ASAP",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, it's unit 15A. Neighbors upstairs have been super loud all week nigga, thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey its unit 1d furnace is making that weird clicking noise again can u get it checked pls",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey dishwasher won't drain and there's standing water inside. Let me know if u can help",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 11c my mailbox lock broke and the key wont turn lemme know okay?",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude, u know unit 11b? no heat atm and it's super cold in there lemme know when ur busy ok?",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of a service representative.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of a service representative."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey front door don't lock right now thanks",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate service.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate service."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey ants coming in near the hall win lol pls come ASAP guys",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude, the dishwasher in my 24d place isn't draining and there's like a bunch of water stuck inside. can you please help?",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, u know tht the gate on 22c hasn't been closing properly fuhve whole days nd there's that burnt stench comming frm nxt to the water heater? tysm",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming week. Additionally, I have recorded your concern about the appliance issue so that it can be addressed concurrently during their visit.\", \"additional_issues\": [{\"category\": \"Appliance\", \"urgency\": \"Emergency\"}]}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming week. Additionally, I have recorded your concern about the appliance issue so that it can be addressed concurrently during their visit.",
+        "additional_issues": [
+          {
+            "category": "Appliance",
+            "urgency": "Emergency"
+          }
+        ]
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey there window in the livin room won\u2019t close all the way cold air comin in can ya get a sec to fix this?",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, ugh the railing on my balcony at unit 31a is wobbly, need to get looked at ASAP pls",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next day.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next day."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there someone gotta get that car alarm fixed in the garage it\u2019s been annoying \ud83d\udee0\ufe0f",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in the upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in the upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the mailbox lock is busted and the key won't turn plus my car alarm in the garage has been going off like crazy, thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule.\", \"additional_issues\": [{\"category\": \"Noise\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule.",
+        "additional_issues": [
+          {
+            "category": "Noise",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 36c stove stinks flem if u turn the burners on n my upstairs neighbors have been super noisy every night thx for checking \ud83d\ude24",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your noise concern as well so that it can be addressed concurrently.\", \"additional_issues\": [{\"category\": \"Noise\", \"urgency\": \"Low\"}]}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your noise concern as well so that it can be addressed concurrently.",
+        "additional_issues": [
+          {
+            "category": "Noise",
+            "urgency": "Low"
+          }
+        ]
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey so i just noticed that the balcony railing in unit 36a kinda feels wobbly if you try to lean on it any like oh no \ud83d\ude31 needs checked out or something",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate action.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate action."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "its unit 21d mailbox lock is busted, key don't want to turn, can u pls get here ASAP?",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there its unit 40c front intercom buzzer is not working letting you know.",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there it\u2019s unit 21b there\u2019s like this weird banging sound in the walls at nite help pls ASAP",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the vent in the bath just sucks like... totally don't get any good airflow out there would appreciate if you could look into that one pls \ud83d\ude4f",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude there\u2019s like a burny smell coming from the outlet close to where the water heater is and i\u2019ve been hearing this weird banging noise at night it\u2019s kinda annoying lol if u can look into it thatd be great thanks!",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate dispatch of personnel today.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate dispatch of personnel today."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey parking gate been stuck open for 2 days now and the balcony railing kinda wobbles a bit when I try to lean on it so pls ASAP pls",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concerns and will ensure they are addressed during our upcoming inspection.\", \"additional_issues\": [{\"category\": \"Structural\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concerns and will ensure they are addressed during our upcoming inspection.",
+        "additional_issues": [
+          {
+            "category": "Structural",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey intercom dudes, can u pls check out the front buzzer? it's not working atm and that buggin me. thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey bro, unit 16b livin room win doensn't want to shut all the way, lettin' cold air come through, pls fix ASAP",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "its the unit 33c mailbox lock broke, my key wont turn now lol",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in the upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in the upcoming inspection schedule."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there outlet in the bathroom spark up and furnace been makein that loud click noise like right before it turns on u?",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are scheduling immediate action.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are scheduling immediate action."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so i got a msg that someone's car alarm is going off in the garage of unit 4a lol gotta let you know about this shrimp",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey man, noticed a crack on the wall in the kitchen, appreciating ya for knowing about that one.",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for an inspection within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for an inspection within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there its unit 5d the hall light on 3rd fl is still off from last wk lemme know",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man its unit 2a the washer leaking like a bit on the floor during spin ok if u can check that out later \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there, so last night the fire alarm was like extra noisy for about an hour and I saw this big crack on the wall in the hallway. Thanks!",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your report of the structural concern for concurrent review during that visit.\", \"additional_issues\": [{\"category\": \"Structural\", \"urgency\": \"Emergency\"}]}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule someone to inspect it within the upcoming days. Additionally, I have recorded your report of the structural concern for concurrent review during that visit.",
+        "additional_issues": [
+          {
+            "category": "Structural",
+            "urgency": "Emergency"
+          }
+        ]
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude keep trippin' on my microwaves lol need to check that out ASAP thx \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.0,
+      "per_field": {
+        "category": false,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey so the thing is, on unit 28d the mailbox lock broke and now the key doesn't turn. Also hear some weird noises like someone scratching in the walls at nite, think it might be a rodent when u got time to look into it?",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern regarding both matters and will schedule them for inspection within the upcoming days.\", \"additional_issues\": [{\"category\": \"Pest\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern regarding both matters and will schedule them for inspection within the upcoming days.",
+        "additional_issues": [
+          {
+            "category": "Pest",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there its unit 21a toliet flushin probs wont go down at all thanks",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey there bro my garage door ain't closing all the way thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 37d, the AC hasn't been working for like 3 days, please get on this ASAP pls",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next day.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we are addressing your concern promptly and anticipate having personnel available within the next day."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man half the outlets in the kitchen aren't working anymore woah",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey its unit 36d garbage disposal is jammed and making a buzzin noise thx",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its unit 20d in that building the fire alarm kept going off like crazy for an hour last night",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so my furnace on unit 22c been making that weird clicking noise right before it turns on like really annoying and i cant seem to get it fixed.",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so i noticed a crack on the wall in my room at unit 17a woah that's kinda freaky",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its the water heater in unit 20D making that loud bang i noticed i need to check on that ASAP.",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there any issues with the window in the living room it's not closing all the way and letting in cold air thanks \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey noticed a wasp nest forming on the balcony any chance u can take care of that \ufe0f",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey hey there its unit 6a there's this weird banging noise at night dude pls get it checked ASAP ok kay?",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey so its unit 37A. Fire alarm was going off like crazy for an hour last night and the bathroom sink keeps dripping non-stop, can u pls get on it ASAP?",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern regarding both issues. They will be addressed concurrently during our upcoming inspection visit.\", \"additional_issues\": [{\"category\": \"Plumbing\", \"urgency\": \"Low\"}]}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern regarding both issues. They will be addressed concurrently during our upcoming inspection visit.",
+        "additional_issues": [
+          {
+            "category": "Plumbing",
+            "urgency": "Low"
+          }
+        ]
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "Hey there's like an eternal drip on that outside faucet yo",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so there\u2019s this stupid car alarm that keeps going off in my garage pls",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has now been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man its the toilet in the hallway of unit 33a still won't stop running would really appreciate if you could look into this for me thx",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey hey so i have a unit 12b issue. like the ceiling tile just dropped and it's messin' with my livin' room lol and then the wash bin was leakin' a teeny bit when it spun too",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days.\", \"additional_issues\": [{\"category\": \"Appliance\", \"urgency\": \"Low\"}]}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days.",
+        "additional_issues": [
+          {
+            "category": "Appliance",
+            "urgency": "Low"
+          }
+        ]
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey there's a big issue with the toilet here, it ain't flushing at all and been clogged for ages, can you get someone out ASAP please?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel on site within the next 24 hours.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel on site within the next 24 hours."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man i'm getting bugged by some noise at night, thinking it might be a critter. would totally appreciate you checking it out if you get a chance ok?",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey so my washin' machine kinda leaked a bit on the floor while it was spinning, u got any ideas?",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i saw this crack on the wall in the hall from unit 9d like, notice it today so beef up that area or we might have a leak issue or something lol",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 34d bro i swear the main pipe in the sink just burst water all over my place and my upstairs neighbors been super noisy all week can u pls take care of it thx",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate action today.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate action today."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 38b toilet is clogged and not flushing at all ya know i really need this fixed ASAP lol",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having an individual available within the next day.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having an individual available within the next day."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 22b gabinete est\u00e1 bloqueado y hace ruido cuando suenas",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i think its unit 22b throttel screen is blank and not turning on. thanks",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": false,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, i swear there's some dude's car alarm keep going off in the garage ur help pls",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man, it's unit 24d b yeah the ceiling fan in the bath is super noisy and idk what's causing it i hope u can look into this cuz it's really annoying lmk if u need any more info or pics lol",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have now included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the water heater in unit 2d is being loud with that banging sound and totally appreciate it if u could look into this pronto pls \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey it's unit 38b, no heat at all and it's super cold in here lemme know?",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of a service representative.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of a service representative."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "like seen a few roaches in the kitchen nite and day for couple of days now ur help pls",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey it's unit 3b, we found a wasp nest on the balcony needs taken care of ASAP.",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the thermostat screen is blank and won't turn on, lemme know when u got time to look at this one \ud83d\ude4f",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for an inspection within the upcoming days.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for an inspection within the upcoming days."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its unit 3d dishwasher not draining and there's like standing water in the bottom, and the window in the hall isn't closing all the way so it's letting cold air in lemme know \ud83d\udee0\ufe0fwnds\u00f8r",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern regarding both issues. We will schedule an inspection by one of our team members within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey, just wanted to let you know that the front door of unit 2A doesn't lock right anymore. Tks",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of personnel.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of personnel."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey its unit 23d furnace is making that loud clicking noise before it turns on, lemme know \ud83d\ude31",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "HVAC",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey so its unit 31a bro a pipe busted under the sink and wat's everywhere ya know? Need to get this fixed ASAP ok?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate service.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate service."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey dude found a wasp nest building on my balcony \ud83d\udc1c",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey so the ceiling fan in the hall is grumbling and needin' some attention ASAP pls",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so its unit 10a bro i noticed a crack on the bathroom wall need to get that looked at ASAP man",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey man, last night the fire alarm in our unit was going off randomly for like an hour. Let you know.",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "heyitsunit39Dwashingmachineleaksalittleintothefloorduringthespincycleasapplease",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey, unit 23c ya? Umm, I've been having issues with the breaker tripping every time I use the microwave. It's really annoying cuz it keeps cutting off. Thought maybe u could look into it? Thanks!",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey hey so the microwaves been tripping the breaker on unit 38c and like the bathroom window don\u2019t want to go all the way closed causing cold air getting in there any chance u can take a look lol",
+      "raw_output": "{\"category\": \"Electrical\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and we will schedule an inspection by one of our team members within the upcoming days.\", \"additional_issues\": [{\"category\": \"Structural\", \"urgency\": \"Low\"}]}",
+      "predicted": {
+        "category": "Electrical",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and we will schedule an inspection by one of our team members within the upcoming days.",
+        "additional_issues": [
+          {
+            "category": "Structural",
+            "urgency": "Low"
+          }
+        ]
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey it's unit 37d, oven door won't close all the way lemme know \ud83d\ude4f",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so front door's not locking right now and the toilet's backed up and won't flush, got any chances to look at those?",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be scheduled for one of our upcoming visits. Additionally, I have recorded your report on the plumbing concern as well.\", \"additional_issues\": [{\"category\": \"Plumbing\", \"urgency\": \"Medium\"}]}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be scheduled for one of our upcoming visits. Additionally, I have recorded your report on the plumbing concern as well.",
+        "additional_issues": [
+          {
+            "category": "Plumbing",
+            "urgency": "Medium"
+          }
+        ]
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey hey its unit 28d bathroom toilet won\u2019t shut off man that\u2019s annoying i\u2019ll let u know if it fixes itself lol",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 14b in that buildin', the fire alarm been goin' off by itself all night, ASAP pls",
+      "raw_output": "{\"category\": \"Noise\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Noise",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Noise",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey so the kitchen sink has been leakin' under the cabinet for 4 days, water poolin' near the baseboard, need that fixed ASAP pls",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"High\", \"draft_response\": \"Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next day.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "High",
+        "draft_response": "Thank you for bringing this to our attention; we understand its importance. We are allocating resources accordingly and anticipate having personnel available within the next day."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "High"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey there, just wanted to let u know that my washing machine was leaking a tiny bit on the floor during the spin cycle. Appreciate it if you could check this out soon. Unit 3B",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "like i said, the front door to my place at 36a won't latch right now lol",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its immediacy, we are arranging immediate dispatch of personnel.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its immediacy, we are arranging immediate dispatch of personnel."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "Hey it\u2019s unit 20D mailbox lock messed up, key won\u2019t turn needs fixing ASAP ok?",
+      "raw_output": "{\"category\": \"General\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "General",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; we have included it in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "General",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey man its the spigot on unit 21b that's just drippin' all the time need to get that looked at soon okay?",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been included in our upcoming inspection schedule."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its unit 26b got messed up by some mice nibbled through a cereal box lol",
+      "raw_output": "{\"category\": \"Pest\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "Pest",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Pest",
+        "urgency": "High"
+      },
+      "mean_accuracy": 0.5,
+      "per_field": {
+        "category": true,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey its unit 23d water heater be making that loud banging noise pls get to it ASAP",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have recorded your concern and intend to arrange for one of our team members to review it within the upcoming days."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so the garbage disposal is all messed up and making that weird buzzing sound again",
+      "raw_output": "{\"category\": \"Appliance\", \"urgency\": \"Low\", \"draft_response\": \"Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection.\"}",
+      "predicted": {
+        "category": "Appliance",
+        "urgency": "Low",
+        "draft_response": "Thank you for bringing this to our attention; it has been noted and will be included in our upcoming inspection."
+      },
+      "target": {
+        "category": "Appliance",
+        "urgency": "Low"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "hey so it's unit 12b smelly from the vent next to the hot water heater like ASAP pls \ud83d\ude4f",
+      "raw_output": "{\"category\": \"HVAC\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it promptly.\"}",
+      "predicted": {
+        "category": "HVAC",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted your concern and intend to arrange for one of our team members to review it promptly."
+      },
+      "target": {
+        "category": "Electrical",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 0.0,
+      "per_field": {
+        "category": false,
+        "urgency": false
+      }
+    },
+    {
+      "input": "hey man its unit 5a bro, like there's a big pipe that busted and water is everywhere ya know? let you know if it gets worse",
+      "raw_output": "{\"category\": \"Plumbing\", \"urgency\": \"Emergency\", \"draft_response\": \"Thank you for bringing this to our attention promptly\\u2014given its urgency, we are arranging immediate action.\"}",
+      "predicted": {
+        "category": "Plumbing",
+        "urgency": "Emergency",
+        "draft_response": "Thank you for bringing this to our attention promptly\u2014given its urgency, we are arranging immediate action."
+      },
+      "target": {
+        "category": "Plumbing",
+        "urgency": "Emergency"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    },
+    {
+      "input": "its the window in the bath of unit 7b that doesn't fully close and letting cold air come in need to fix this ASAP",
+      "raw_output": "{\"category\": \"Structural\", \"urgency\": \"Medium\", \"draft_response\": \"Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days.\"}",
+      "predicted": {
+        "category": "Structural",
+        "urgency": "Medium",
+        "draft_response": "Thank you for bringing this to our attention; we have noted it and will arrange for one of our team members to inspect it within the upcoming days."
+      },
+      "target": {
+        "category": "Structural",
+        "urgency": "Medium"
+      },
+      "mean_accuracy": 1.0,
+      "per_field": {
+        "category": true,
+        "urgency": true
+      }
+    }
+  ]
+}
