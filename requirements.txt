@@ -1,0 +1,13 @@
+# Pins carried over from a separate project's fine-tuning work, where they have real evidence
+# behind them (not guessed): trl>=1.10.0 is pod-confirmed against a real RunPod GPU run
+# (2026-08-13) for this same base-model family; the rest are a local-venv `pip freeze` from the
+# same date, not yet pod-confirmed for this repo specifically. Re-pin from a live pod's
+# `pip freeze` right after this repo's first confirmed-working training run.
+
+transformers==5.5.3
+trl>=1.10.0
+peft==0.18.1
+bitsandbytes==0.49.2
+datasets==5.0.0
+accelerate==1.6.0
+pyyaml==6.0.3

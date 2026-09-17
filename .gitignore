@@ -1,0 +1,10 @@
+# Adapter weights/checkpoints - large (hundreds of MB to a few GB), reproducible by re-running
+# train.py. report.json/eval_*.json stay tracked - those are the actual evidence a run happened.
+runs/*/adapter/
+runs/*/checkpoint-*/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,30 @@
+# Leaseline maintenance-triage fine-tune - standalone config (no shared multi-task schema;
+# this repo trains exactly one thing, so there's exactly one config).
+
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: all-linear
+
+train:
+  epochs: 3
+  learning_rate: 0.0002
+  max_seq_len: 1024
+  batch_size: 1
+  grad_accum: 16
+  use_qlora: true
+
+# Fields graded for the accept/reject decision - both closed-set, 100% filled by construction.
+# draft_response rides along in training but is never graded (open-ended text).
+fields: [category, urgency]
+
+# An adapter is accepted only if mean field-accuracy (category+urgency) on gold.jsonl improves
+# over the base model by at least this much. Same bar the ait-lab pipeline used for this task
+# shape (task.type: extraction) before this repo went standalone.
+min_task_gain: 0.05
+
+data_dir: ../../data
+output_dir: ../../runs
