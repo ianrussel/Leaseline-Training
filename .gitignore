@@ -20,3 +20,9 @@ share
 # Pod-specific connection details (IP/port/keys) for running train.py on rented GPUs - session-
 # specific, never meant to be committed. See remote-compute/runpod.md for the actual runbook.
 remote-compute/
+
+# Stray secrets notes that don't belong in this repo at all (Supabase is part of the leaseline
+# product's auth, unrelated to training) - ignored here as a safety net, but see supabase.md for
+# where this actually got moved to.
+supabase.md
+huggingface.md

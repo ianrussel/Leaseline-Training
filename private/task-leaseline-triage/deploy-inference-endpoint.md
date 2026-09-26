@@ -81,15 +81,26 @@ first deploy.
 
 Use `merge_adapter.py` (in this folder, alongside `train.py`/`evaluate.py`) - run it wherever
 `transformers`/`peft`/`torch` are available; the training pod (has everything already installed)
-is the easiest place, right after a run completes and before you tear the pod down:
+is the easiest place, right after a run completes and before you tear the pod down.
+
+**If running locally, point `--out-dir` at a partition with room** - the default (a `merged/`
+sibling of the adapter dir, inside this repo) lands on whichever filesystem this repo lives on,
+which may not have ~3GB free (this repo's root filesystem has been an issue before - see
+`HF_HOME` below). Check `df -h` first if unsure:
 
 ```bash
-python merge_adapter.py --adapter-dir ../../runs/seed0/adapter
+python merge_adapter.py --adapter-dir ../../runs/seed0/adapter --out-dir /data/leaseline-merged/seed0
 ```
 
+(`/data` is this machine's separate, larger partition - `HF_HOME` is already pointed there too
+via `/data/hf-cache/huggingface`, which is why downloading the base model during the merge isn't
+the disk-space risk here; the merge's *output* is. Substitute whatever large-enough path exists
+on your machine if `/data` isn't it.)
+
 It reads which base model to merge against from the adapter's own `adapter_config.json`
-(`base_model_name_or_path`) rather than needing it typed in again, and writes the merged model to
-`../../runs/seed0/merged` by default (pass `--out-dir` to override).
+(`base_model_name_or_path`) rather than needing it typed in again, and now also writes a minimal
+`README.md` with `pipeline_tag: text-generation` metadata into the output directory (see "no
+handler.py" note below for why that matters).
 
 Small enough (1.5B, bf16) to also run on a normal CPU machine if you'd rather do this step
 locally after pulling the adapter down via `remote-compute/runpod.md` - just slower, no GPU
@@ -113,21 +124,64 @@ read - a read-only token can't create repos.
 **Upload the merged model to it:**
 
 ```bash
-hf upload <your-username>/leaseline-triage-v0 runs/seed0/merged .
+hf upload <your-username>/leaseline-triage-v0 /data/leaseline-merged/seed0 .
 ```
 
-This uploads the *contents* of `runs/seed0/merged` (the model weights, config, tokenizer files
-from step 2) to the root of the repo - the trailing `.` matters, it's the destination path inside
-the repo, not a typo. For a ~3GB folder this takes a few minutes depending on your connection;
-`hf upload` shows a progress bar and resumes cleanly if interrupted.
+(Or wherever `--out-dir` actually pointed in step 2 - match it exactly.) This uploads the
+*contents* of that folder (the model weights, config, tokenizer files, `README.md`) to the root
+of the repo - the trailing `.` matters, it's the destination path inside the repo, not a typo.
+For a ~3GB folder this takes a few minutes depending on your connection; `hf upload` shows a
+progress bar and resumes cleanly if interrupted.
 
 **Verify it landed**: open `https://huggingface.co/<your-username>/leaseline-triage-v0` in a
 browser (you'll need to be logged in there too, since it's private) and confirm the files list
-matches what's in `runs/seed0/merged` locally - at minimum `config.json`, `model.safetensors` (or
-sharded `model-*.safetensors` files for a model this size), and the tokenizer files.
+matches what's in the merged output dir locally - at minimum `config.json`, `model.safetensors`
+(or sharded `model-*.safetensors` files for a model this size), `README.md`, and the tokenizer
+files.
 
 Re-running the upload command later (a new adapter after more training) just re-uploads to the
 same repo path - Hugging Face versions it automatically via commit history, so nothing is lost.
+
+**If you already uploaded before `merge_adapter.py` wrote a `README.md`** (it now does - see its
+source for why), your repo has no `pipeline_tag` metadata, and the Inference Endpoint creation
+page may warn *"no handler.py file was found... deploying this model will probably fail"*. If you
+deploy anyway with the task left on its default, the endpoint boots and immediately crashes with:
+
+```
+KeyError: "Unknown task custom, available tasks are [..., 'text-generation', ...]"
+```
+
+Confirms exactly what the warning implied: the endpoint's **`Task`** setting (separate from the
+repo's own metadata - a per-endpoint config value, not something `README.md` fixes retroactively)
+was left as `Custom`, and the container literally calls `pipeline(task="custom", ...)`, which
+isn't a real transformers task. Fix:
+
+- Go to the endpoint's **Settings** and change **Task** to **`Text Generation`**. If the UI
+  won't let you edit it on an already-created endpoint, **delete it and create a new one**,
+  explicitly picking `Text Generation` as the task this time.
+- Re-uploading with the fixed `README.md` (re-run `merge_adapter.py` then `hf upload`) is still
+  worth doing too - it fixes the *warning* at creation time for next time, but doesn't by itself
+  fix an endpoint whose `Task` was already locked in as `Custom`.
+
+`Qwen2ForCausalLM` is a standard, fully-supported architecture for the `text-generation` task -
+once `Task` is set correctly, no `handler.py` is needed at all.
+
+**Second failure mode, past the `Task` fix**: with `Task` correctly set to `Text Generation`, the
+endpoint can still crash while loading the *tokenizer*:
+
+```
+AttributeError: 'list' object has no attribute 'keys'
+  (in tokenization_utils_base.py, _set_model_specific_special_tokens)
+```
+
+Cause: `merge_adapter.py` originally reloaded the tokenizer via `AutoTokenizer.from_pretrained()`
+and re-saved it, which re-serializes `tokenizer_config.json` using whichever `transformers`
+version is installed *locally* - if that differs from the version running inside the deployed
+container, it can write a field (`extra_special_tokens`) in a format the container's version
+can't parse. Fixed now: `merge_adapter.py` copies `tokenizer.json`/`tokenizer_config.json`/
+`chat_template.jinja` byte-for-byte from the adapter dir instead of reloading+re-saving them,
+sidestepping any version drift entirely. If you hit this on a repo uploaded before this fix,
+re-run `merge_adapter.py` and re-upload, same as the `README.md`/handler.py fix above.
 
 ## 4. Create the Inference Endpoint
 
@@ -176,27 +230,19 @@ that tolerantly; the product code should do the same rather than assuming a clea
 
 ## 6. Wire it into `leaseline`
 
-New Vercel serverless function, same shape as the existing `api/chat.js` but calling this
-endpoint instead of Anthropic's API - e.g. `leaseline/api/triage.js`:
-
-```js
-const HF_ENDPOINT_URL = process.env.HF_ENDPOINT_URL;   // the endpoints.huggingface.cloud URL
-const HF_TOKEN = process.env.HF_TOKEN;
-
-// Build the same system prompt as prepare_data.py's INSTRUCTION and the same chat-template
-// shape the model was trained on - a mismatch here silently degrades output quality even
-// though nothing errors.
-```
+**Done** - `leaseline/api/triage.js`, same shape as the existing `api/chat.js` but calling this
+endpoint instead of Anthropic's API. Covers: the exact chat-template prompt shape the model was
+trained on, tolerant JSON extraction (mirrors `evaluate.py`'s `extract_json_obj`), a distinct
+503 response for scale-to-zero cold starts (not a generic error - the endpoint is booting, not
+broken), and the keyword safety-net floor flagged in `progress.md`'s Phase 2 notes (forces a
+minimum `Emergency` urgency on hard trigger phrases - gas smell, sparking, flooding, broken locks
+- deliberately narrow and NOT generic tone words like "ASAP", since the training data review
+found tenants use those as filler for trivial issues just as often as real emergencies).
 
 Set `HF_ENDPOINT_URL` and `HF_TOKEN` in Vercel's dashboard (Project -> Settings -> Environment
 Variables), same pattern as `ANTHROPIC_API_KEY` already documented in `leaseline/.env.example` -
 never commit either. This `HF_TOKEN` is the **read-only** production token from step 0, not the
 write-scoped one used locally to create/upload the repo - they're deliberately different tokens.
-
-Before returning the parsed result to the dashboard, apply the keyword safety-net floor discussed
-in `leaseline/progress.md`'s Phase 2 notes (force a minimum urgency on hard trigger phrases like
-"gas smell", "sparking", "won't lock") - cheap insurance against the specific under-triage failure
-mode found in `runs/seed0`'s eval results, independent of model accuracy.
 
 ## 7. Updating later (a new adapter after more training)
 
