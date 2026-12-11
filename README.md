@@ -49,10 +49,9 @@ the full task writeup, GPU sizing, and the RunPod notebook.
 
 ## Status
 
-Written but **not yet run end-to-end** - no GPU on this machine to verify `train.py`/`evaluate.py`
-actually execute correctly against a real model. The scoring logic (`field_accuracy`,
-`extract_json_obj`) is unit-tested and confirmed correct; the model-loading and training code
-follows a proven-working pattern from elsewhere but hasn't itself been executed here. Treat the
-first real RunPod run as also verifying this code, not just producing a result from
-already-trusted code.
+Run end-to-end on a rented RunPod GPU (`seed0`, Qwen2.5-1.5B-Instruct): base model scored 53.7%
+mean field accuracy, the fine-tuned adapter scored 92.7% (`min_task_gain` is 0.05) - verdict
+**ACCEPT**. See `runs/seed0/report.json` for the summary and `eval_base.json`/`eval_tuned.json`
+for the full per-example breakdown. `merge_adapter.py` / `deploy-inference-endpoint.md` are the
+next steps to actually serve this adapter.
 # Leaseline-Training

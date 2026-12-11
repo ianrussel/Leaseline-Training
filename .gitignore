@@ -26,3 +26,6 @@ remote-compute/
 # where this actually got moved to.
 supabase.md
 huggingface.md
+
+# Scratch/backup copies (e.g. train.pyxx)
+*.*xx

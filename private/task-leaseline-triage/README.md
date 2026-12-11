@@ -120,9 +120,9 @@ cheapest viable model before spending more on a bigger one, not caution for its 
   much pricier tier (roughly 40-80GB+ even at 4-bit) and a longer run, turning a few-dollar
   experiment into a real expense - for a v0 whose entire purpose is cheaply testing whether
   fine-tuning clears the ACCEPT bar (`min_task_gain` in `config.yaml`) at all.
-- **Iteration risk**: this repo's own training code hasn't been run end-to-end yet (see "Status"
-  below) and gold.jsonl just needed a real fix earlier in review - mistakes like that are a
-  non-event to re-run at 1.5B's cost, and a real cost at 32B's.
+- **Iteration risk**: gold.jsonl needed a real fix earlier in review, and the first end-to-end
+  run (see "Status" below) is exactly the kind of thing that could still turn up a bug - mistakes
+  like that are a non-event to re-run at 1.5B's cost, and a real cost at 32B's.
 - **Production cost**: the eventual deploy target is a scale-to-zero HF Inference Endpoint
   triaging live tenant messages cheaply (per the product's own "~2 seconds" claim) - 1.5B is far
   cheaper to host and faster to respond than 32B, which matters continuously, not just once.
@@ -176,13 +176,11 @@ the two fields that actually drive the product's triage decision. It says nothin
 about `draft_response` quality (never graded) - that still wants a human read-through before
 shipping, same caveat the source dataset's own README carries.
 
-## Status: not yet run end-to-end
+## Status: run end-to-end on RunPod - ACCEPT
 
-This code has not executed against a real model - no GPU on the machine it was written on. The
-pure scoring logic (`field_accuracy`/`extract_json_obj` in `evaluate.py`) is unit-tested and
-confirmed correct. The model-loading/`SFTTrainer` calls in `train.py`/`evaluate.py` follow a
-verified-working pattern from a separate project's fine-tuning code (same transformers/trl
-version family, same base-model family), but that's evidence the *pattern* works, not that
-*this file* has been executed. Treat the first real RunPod run as also validating this code, not
-just producing a result from already-trusted code - if it fails on an API mismatch, that's most
-likely `requirements.txt`'s pins drifting from what actually installs, not a logic bug.
+`train.py --config config.yaml --seed 0` and `evaluate.py` have both run against a real rented
+GPU (see `remote-compute/runpod.md`). Result (`runs/seed0/report.json`): base model 53.7% mean
+field accuracy, tuned adapter 92.7% (gain 0.39, comfortably past `min_task_gain: 0.05`) -
+**ACCEPT**. The adapter is saved at `runs/seed0/adapter/`. Not yet done: `draft_response` quality
+still hasn't had a human read-through (see "What a result here would mean" above), and the
+adapter hasn't been merged/deployed yet (`merge_adapter.py`, `deploy-inference-endpoint.md`).
